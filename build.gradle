@@ -1,0 +1,5 @@
+plugins {
+    // Keep the Android Gradle Plugin in one place. AGP 8.6.1 is known-good with
+    // the Gradle 8.13 wrapper and the arm64 aapt2 override used on this device.
+    id 'com.android.application' version '8.6.1' apply false
+}

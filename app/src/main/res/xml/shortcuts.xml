@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="internal"
+        android:enabled="true"
+        android:icon="@drawable/ic_storage"
+        android:shortcutShortLabel="@string/shortcut_internal"
+        android:shortcutLongLabel="@string/shortcut_internal_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetClass="com.reich.rootexplorer.MainActivity"
+            android:targetPackage="com.reich.rootexplorer">
+            <extra
+                android:name="com.reich.rootexplorer.extra.PATH"
+                android:value="/storage/emulated/0" />
+        </intent>
+        <categories android:name="android.shortcut.conversation" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="root"
+        android:enabled="true"
+        android:icon="@drawable/ic_root"
+        android:shortcutShortLabel="@string/shortcut_root"
+        android:shortcutLongLabel="@string/shortcut_root_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetClass="com.reich.rootexplorer.MainActivity"
+            android:targetPackage="com.reich.rootexplorer">
+            <extra
+                android:name="com.reich.rootexplorer.extra.PATH"
+                android:value="/" />
+        </intent>
+        <categories android:name="android.shortcut.conversation" />
+    </shortcut>
+</shortcuts>

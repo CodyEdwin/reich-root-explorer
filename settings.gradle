@@ -1,0 +1,20 @@
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+        google()
+    }
+}
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+// A deliberately small, single-module project: everything that can be shared is
+// split into Java packages instead of Gradle modules, which keeps on-device
+// builds fast (this app is developed and built on the phone itself).
+rootProject.name = 'ReichRootExplorer'
+include ':app'
