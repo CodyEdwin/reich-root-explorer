@@ -104,9 +104,10 @@ Detailed root-shell protocol, tree flattening and planned UI wiring are in
 ## Repo / publication
 
 - Local project: `/root/Projects/reich-root-explorer` (pre-migration).
-- Planned GitHub repo: `CodyEdwin/reich-root-explorer`.
-- The GitHub repo has **not been created yet**; create it only after the app
-  builds and has been smoke-tested. `gh` is authenticated on the dev machine.
+- GitHub repo: `CodyEdwin/reich-root-explorer` (public, branch `main`).
+- The repo currently contains the WIP scaffold and is intentionally not
+  buildable; push UI work to `main` (or a feature branch) as it lands.
+- `gh` is authenticated on the dev machine.
 
 ## Migration
 

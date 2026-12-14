@@ -22,8 +22,8 @@ KernelSU `su` shell, modular packages, and a custom dark design system.
 | Package | `com.reich.rootexplorer` |
 | App name | Reich Root Explorer |
 | Version | `0.1.0` (versionCode 1), **not released** |
-| Git | local WIP commit only; remote **not created yet** |
-| Planned remote | `github.com/CodyEdwin/reich-root-explorer` |
+| Git | local + GitHub, `main` @ `3359d5a` (WIP scaffold) |
+| Remote | `github.com/CodyEdwin/reich-root-explorer` (public) |
 | License | MIT |
 
 ## What is done
@@ -104,7 +104,7 @@ written**:
 - RootShell / RootFileSystem / parsers have **not been compiled or device-tested**
   yet. Expect small compile fixes on first build.
 - No unit tests have been written (only the dependency is declared).
-- No GitHub repo, release APK, screenshots or README feature screenshots.
+- No release APK or screenshots yet.
 
 ## Locked product decisions
 

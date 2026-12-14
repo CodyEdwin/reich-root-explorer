@@ -3,6 +3,8 @@
 A **Java-only Android root file manager** built for a rooted Motorola moto g play
 2026, in the spirit of **X-plore File Manager**.
 
+Repository: <https://github.com/CodyEdwin/reich-root-explorer>
+
 > **Status: scaffold + backend. No APK yet.**
 > The project is paused for a filesystem migration. The design system, manifest
 > and the complete file-system/root backend exist; the Activities, layouts,
